@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Performr voor de pers</title>
+    <meta
+      name="description"
+      content="De officiële logo’s van Performr, een korte introductie en drukbestanden voor redacties."
+    />
+    <meta name="theme-color" content="#0b1728" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <style>
+      @font-face {
+        font-family: Jakarta;
+        src: url('lettertype/plus-jakarta-sans-latin.woff2') format('woff2');
+        font-style: normal;
+        font-weight: 200 800;
+        font-display: swap;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      :root {
+        --ink: #0b1728;
+        --blue: #0252fe;
+        --sky: #5283ff;
+        --border: #d7e0ed;
+        --muted: #455670;
+      }
+      body {
+        margin: 0;
+        color: var(--ink);
+        font:
+          500 16px/1.65 Jakarta,
+          Arial,
+          sans-serif;
+      }
+      h1,
+      h2,
+      h3,
+      p {
+        margin: 0;
+      }
+      a,
+      button {
+        font: inherit;
+        text-underline-offset: 0.2em;
+        color: inherit;
+        cursor: pointer;
+      }
+      a:hover,
+      button:hover {
+        text-decoration: underline;
+      }
+      a:focus-visible,
+      button:focus-visible {
+        outline: 3px solid #e97820;
+        outline-offset: 4px;
+      }
+      a {
+        text-decoration: none;
+      }
+      button {
+        background: none;
+        border: 0;
+        padding: 0;
+      }
+      .wrap {
+        width: min(1140px, 89%);
+        margin: auto;
+      }
+      header .wrap,
+      nav,
+      .row,
+      .actions,
+      footer .wrap {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 24px;
+      }
+      header .wrap {
+        height: 84px;
+      }
+      header img {
+        display: block;
+        width: 157px;
+      }
+      nav a,
+      .actions a,
+      .actions button,
+      .tag {
+        font-weight: 700;
+        font-size: 14px;
+      }
+      nav {
+        gap: 36px;
+      }
+      .hero {
+        background: var(--ink);
+        color: white;
+        overflow: hidden;
+      }
+      .hero .wrap {
+        position: relative;
+        padding: 80px 0 86px;
+        display: grid;
+        grid-template-columns: 58% 42%;
+        align-items: center;
+      }
+      .intro {
+        position: relative;
+        z-index: 1;
+      }
+      h1 {
+        font-size: clamp(54px, 6.45vw, 95px);
+        font-weight: 800;
+        line-height: 1.04;
+        letter-spacing: -0.065em;
+      }
+      h1 span {
+        display: block;
+        color: #89adff;
+      }
+      .hero p {
+        margin: 28px 0 30px;
+        color: #d9e3f8;
+        font-size: clamp(16px, 1.3vw, 19px);
+        max-width: 31em;
+        letter-spacing: -0.01em;
+      }
+      .art {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 1.25;
+        display: grid;
+        place-items: center;
+        isolation: isolate;
+      }
+      .art:before {
+        content: '';
+        position: absolute;
+        inset: -45% -50%;
+        background: radial-gradient(closest-side, #0b327e 0%, transparent 94%);
+        z-index: -2;
+      }
+      .art svg {
+        position: absolute;
+        width: 187%;
+        height: 187%;
+        z-index: -1;
+      }
+      .art img {
+        width: 78%;
+        margin-left: 7%;
+        display: block;
+      }
+      .actions {
+        justify-content: flex-start;
+        gap: 21px;
+        flex-wrap: wrap;
+      }
+      .actions > * {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+      }
+      .primary {
+        padding: 14px 21px;
+        border-radius: 12px;
+        background: var(--blue);
+      }
+      .primary:hover {
+        background: #154cdb;
+        text-decoration: none;
+      }
+      .actions svg {
+        width: 19px;
+        height: 19px;
+      }
+      section.wrap {
+        padding: 68px 0 76px;
+      }
+      h2 {
+        font-size: clamp(29px, 3.8vw, 48px);
+        font-weight: 800;
+        line-height: 1.12;
+        letter-spacing: -0.055em;
+      }
+      .row p,
+      section p {
+        color: var(--muted);
+        max-width: 56em;
+        margin: 12px 0 0;
+      }
+      .segment {
+        display: flex;
+        gap: 4px;
+        background: #edf2f9;
+        border-radius: 12px;
+        padding: 4px;
+        flex-shrink: 0;
+      }
+      .segment button {
+        border-radius: 9px;
+        padding: 10px 18px;
+        font-size: 14px;
+        font-weight: 700;
+        white-space: nowrap;
+      }
+      .segment [aria-pressed='true'] {
+        background: white;
+        box-shadow: 0 2px 6px #0b17281c;
+        color: var(--blue);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 32px 22px;
+        margin-top: 32px;
+      }
+      .tile {
+        border-radius: 16px;
+        background: #f0f4fa;
+        display: grid;
+        place-items: center;
+        aspect-ratio: 2.55;
+        width: 100%;
+        min-width: 0;
+      }
+      .tile.dark {
+        background: var(--ink);
+      }
+      .tile.white {
+        background: var(--blue);
+      }
+      .tile img {
+        width: 61%;
+        max-height: 80%;
+      }
+      .tile img.symbol {
+        width: 23%;
+      }
+      aside {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 14px;
+      }
+      aside h3 {
+        font-size: 16px;
+        font-weight: 750;
+        letter-spacing: -0.025em;
+      }
+      .files {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .files a {
+        font-size: 13px;
+        font-weight: 800;
+        border: 1px solid var(--border);
+        border-radius: 9px;
+        color: var(--blue);
+        padding: 7px 13px;
+      }
+      .files a:hover {
+        background: #eff4ff;
+        text-decoration: none;
+      }
+      #print {
+        border-top: 1px solid var(--border);
+        padding-top: 48px;
+      }
+      #print p {
+        margin-bottom: 28px;
+      }
+      .printrow {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        padding: 15px 0;
+        border-bottom: 1px solid var(--border);
+        font-size: 15px;
+        font-weight: 700;
+      }
+      .printrow span {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 500;
+        display: inline-block;
+        margin-left: 10px;
+      }
+      footer {
+        padding: 50px 0 40px;
+        background: #f0f4fa;
+      }
+      footer .wrap {
+        align-items: flex-start;
+      }
+      footer h2 {
+        font-size: 25px;
+      }
+      footer p {
+        max-width: 50em;
+        color: var(--muted);
+        font-size: 14px;
+        margin-top: 12px;
+      }
+      footer a {
+        color: var(--blue);
+        font-weight: 800;
+        white-space: nowrap;
+      }
+      #status {
+        position: absolute;
+        top: calc(100% + 10px);
+        font-size: 13px;
+      }
+      @media (max-width: 870px) {
+        header .wrap {
+          height: 72px;
+        }
+        header img {
+          width: 128px;
+        }
+        .hero .wrap {
+          padding: 58px 0 66px;
+          grid-template-columns: 64% 36%;
+        }
+        .actions {
+          gap: 16px;
+        }
+        .actions a,
+        .actions button {
+          font-size: 13px;
+        }
+        .art img {
+          width: 94%;
+          margin-left: 10%;
+        }
+        h1 {
+          font-size: clamp(45px, 7vw, 64px);
+        }
+        .row {
+          align-items: flex-start;
+          flex-direction: column;
+          gap: 18px;
+        }
+        section.wrap {
+          padding: 42px 0 48px;
+        }
+        nav {
+          gap: 18px;
+        }
+        aside h3 {
+          font-size: 14px;
+        }
+        .files {
+          gap: 6px;
+        }
+        .files a {
+          padding: 6px 9px;
+        }
+      }
+      @media (max-width: 640px) {
+        nav {
+          gap: 12px;
+        }
+        nav a {
+          font-size: 13px;
+        }
+        nav a:first-child {
+          display: none;
+        }
+        header .wrap {
+          height: 65px;
+        }
+        header img {
+          width: 117px;
+        }
+        h1 {
+          font-size: clamp(34px, 9vw, 54px);
+        }
+        .hero .wrap {
+          display: block;
+          padding: 42px 0 51px;
+        }
+        .art {
+          position: absolute;
+          top: 23px;
+          right: -5%;
+          width: 32%;
+          aspect-ratio: 1;
+        }
+        .art img {
+          width: 86%;
+          margin: 0;
+        }
+        .art svg {
+          width: 146%;
+          height: 146%;
+        }
+        .hero p {
+          margin: 23px 0 25px;
+          font-size: 15px;
+        }
+        .actions {
+          gap: 14px 19px;
+        }
+        .primary {
+          padding: 12px 15px;
+        }
+        .grid {
+          grid-template-columns: 1fr;
+          gap: 26px;
+          margin-top: 22px;
+        }
+        aside {
+          margin-top: 9px;
+        }
+        footer .wrap {
+          flex-direction: column;
+        }
+        .row p,
+        section p {
+          font-size: 15px;
+        }
+        .printrow {
+          font-size: 14px;
+        }
+        .printrow span {
+          display: block;
+          margin-left: 0;
+        }
+        .segment {
+          width: 100%;
+        }
+        .segment button {
+          flex: 1;
+          padding-inline: 8px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <img src="logos/Performr-logo.svg" alt="Performr" />
+        <nav aria-label="Persmap">
+          <a href="#logos">Logo’s</a><a href="#print">Drukwerk</a><a href="https://cyntax.dev">Contact ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap">
+          <div class="intro">
+            <h1>Performr<span>voor de pers</span></h1>
+            <p id="intro">
+              Performr brengt sporters en coaches samen in één app. Een coach stelt een trainingsschema op en
+              past het aan op basis van de resultaten. In de sportschool ziet de sporter welke oefening volgt,
+              houdt per set het gewicht en het aantal herhalingen bij en geeft na afloop feedback.
+            </p>
+            <div class="actions">
+              <a
+                class="primary"
+                href="https://github.com/Performr-App/pers/releases/latest/download/Performr-Persmap.zip"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4" /></svg
+                >Persmap downloaden</a
+              >
+              <button id="copy">
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  aria-hidden="true"
+                >
+                  <rect x="8" y="8" width="13" height="13" rx="3" />
+                  <path d="M15 5V4a2 2 0 0 0-2-2H5a3 3 0 0 0-3 3v8a2 2 0 0 0 2 2h1" /></svg
+                >Tekst kopiëren
+              </button>
+            </div>
+            <div role="status" id="status"></div>
+          </div>
+          <div class="art" aria-hidden="true">
+            <svg viewBox="0 0 680 620" fill="none">
+              <g stroke="#86adff" stroke-width=".7" opacity=".28">
+                <path
+                  d="M125 511 469 76M168 551 535 101M193 604 626 67M65 469 425 16M153 35V601M466 35V601M31 180H649M31 432H649M31 270H649"
+                  stroke-dasharray="4 7"
+                />
+                <path d="M32 522 463 12M176 607 638 36M77 359H605" />
+                <circle cx="353" cy="307" r="189" stroke-dasharray="2 6" />
+              </g>
+              <path
+                stroke="#87b3ff"
+                stroke-width="1.4"
+                d="M146 180h14m-7-7v14m306 245h14m-7-7v14M146 432h14m-7-7v14m306-259h14m-7-7v14"
+              />
+            </svg>
+            <img src="logos/Performr-beeldmerk-donker.svg" alt="" />
+          </div>
+        </div>
+      </section>
+      <section class="wrap" id="logos">
+        <div class="row">
+          <div>
+            <h2>Logo’s</h2>
+            <p>Kies SVG voor schaalbaar beeld of PNG voor een document.</p>
+          </div>
+          <div class="segment" role="group" aria-label="Uitvoering">
+            <button data-form="logo" aria-pressed="true">Volledig logo</button
+            ><button data-form="beeldmerk" aria-pressed="false">Beeldmerk</button>
+          </div>
+        </div>
+        <div id="marks" class="grid"></div>
+      </section>
+      <section class="wrap" id="print">
+        <div class="row">
+          <h2>Drukwerk</h2>
+          <div class="segment" role="group" aria-label="Uitvoering">
+            <button data-form="logo" aria-pressed="true">Volledig logo</button
+            ><button data-form="beeldmerk" aria-pressed="false">Beeldmerk</button>
+          </div>
+        </div>
+        <p id="printinfo"></p>
+        <div id="files"></div>
+        <p>
+          De PDF bevat het kleurprofiel voor de gekozen papiersoort. Kies bij EPS zelf het juiste profiel. De
+          witte versie is een uitsparing. Zet overdruk hiervoor uit.
+        </p>
+      </section>
+      <noscript
+        ><a href="https://github.com/Performr-App/pers"
+          >Open de persmap op GitHub voor losse downloads.</a
+        ></noscript
+      >
+    </main>
+    <footer>
+      <div class="wrap">
+        <div>
+          <h2>Contact</h2>
+          <p>
+            Performr is in ontwikkeling. Voor een interview, extra beeld of toestemming voor gebruik kun je
+            terecht bij Cyntax.
+          </p>
+          <p>© Cyntax. Vraag vooraf toestemming en houd de kleuren en verhoudingen intact.</p>
+        </div>
+        <a href="https://cyntax.dev">Naar Cyntax ↗</a>
+      </div>
+    </footer>
+    <script>
+      const $ = (id) => document.getElementById(id);
+      function choose(form) {
+        const symbol = form === 'beeldmerk';
+        const heading = symbol ? 'Beeldmerk' : 'Volledig logo';
+        document
+          .querySelectorAll('[data-form]')
+          .forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.form === form)));
+        const files = (dir, end, formats, label) =>
+          '<div class="files">' +
+          formats
+            .map((ext) => {
+              const url = dir + '/Performr-' + form + end + '.' + ext;
+              return (
+                '<a download href="' +
+                url +
+                '" aria-label="' +
+                heading +
+                ', ' +
+                label +
+                ', ' +
+                ext.toUpperCase() +
+                '">' +
+                ext.toUpperCase() +
+                '</a>'
+              );
+            })
+            .join('') +
+          '</div>';
+        $('marks').innerHTML = [
+          ['', 'Op licht', ''],
+          ['-donker', 'Op donker', 'dark'],
+          ['-zwart', 'Zwart', ''],
+          ['-wit', 'Wit', 'white'],
+        ]
+          .map(
+            ([end, label, cls]) =>
+              '<article><div class="tile ' +
+              cls +
+              '"><img class="' +
+              (symbol ? 'symbol' : '') +
+              '" alt="' +
+              heading +
+              ' van Performr, ' +
+              label.toLowerCase() +
+              '" src="logos/Performr-' +
+              form +
+              end +
+              '.svg"></div><aside><h3>' +
+              label +
+              '</h3>' +
+              files('logos', end, ['svg', 'png'], label) +
+              '</aside></article>',
+          )
+          .join('');
+        $('printinfo').textContent = heading + ' in vectoren. Stem de papiersoort af met je drukker.';
+        $('files').innerHTML = [
+          ['gestreken', 'Gestreken papier', 'FOGRA51'],
+          ['ongestreken', 'Ongestreken papier', 'FOGRA52'],
+          ['zwart', 'Zwart', '100% K'],
+          ['wit', 'Wit', 'Uitsparing'],
+        ]
+          .map(
+            ([end, label, profile]) =>
+              '<div class="printrow"><div>' +
+              label +
+              ' <span>' +
+              profile +
+              '</span></div>' +
+              files('drukwerk', '-' + end, ['pdf', 'eps'], label) +
+              '</div>',
+          )
+          .join('');
+      }
+      document
+        .querySelectorAll('[data-form]')
+        .forEach((b) => b.addEventListener('click', () => choose(b.dataset.form)));
+      choose('logo');
+      $('copy').addEventListener('click', async () => {
+        try {
+          await navigator.clipboard.writeText($('intro').innerText);
+          $('status').textContent = 'Tekst gekopieerd.';
+        } catch {
+          const range = document.createRange();
+          range.selectNodeContents($('intro'));
+          const s = window.getSelection();
+          s.removeAllRanges();
+          s.addRange(range);
+          $('status').textContent = 'Tekst geselecteerd. Kies Kopiëren.';
+        }
+      });
+    </script>
+  </body>
+</html>

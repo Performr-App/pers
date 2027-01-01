@@ -1,0 +1,3 @@
+Performr brengt sporters en coaches samen in één app. Een coach stelt een trainingsschema op en past het aan op basis van de resultaten. In de sportschool ziet de sporter welke oefening volgt, houdt per set het gewicht en het aantal herhalingen bij en geeft na afloop feedback.
+
+Performr is in ontwikkeling. Voor vragen en toestemming voor het gebruik van beeldmateriaal kun je terecht bij Cyntax via https://cyntax.dev.
